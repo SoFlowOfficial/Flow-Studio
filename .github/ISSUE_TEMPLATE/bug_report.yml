@@ -1,0 +1,60 @@
+name: Beta bug report
+description: Report a reproducible problem in the current Flow Studio Beta
+title: "[Bug] "
+labels: [bug, beta]
+body:
+  - type: checkboxes
+    attributes:
+      label: Before submitting
+      options:
+        - label: I tested the newest published Beta and searched existing issues.
+          required: true
+        - label: I removed private recordings, paid plug-ins/models, license keys, and personal information.
+          required: true
+  - type: input
+    attributes:
+      label: Flow Studio version
+      placeholder: 2.0.0-beta.1
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Audio setup
+      description: Output device, microphone, input channel, sample rate, and buffer size.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Create a project...
+        2. Add...
+        3. Press...
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Third-party components
+      description: List any relevant VST3 name/version or Applio version, or write None.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Additional context
+      description: Add non-private screenshots or other details that help reproduce the issue.

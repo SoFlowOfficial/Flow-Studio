@@ -1,0 +1,71 @@
+<p align="center">
+  <img src="assets/flow-studio-logo.png" alt="Flow Studio logo" width="150">
+</p>
+
+<h1 align="center">Flow Studio Beta</h1>
+
+<p align="center">
+  A native Windows vocal-recording and music-production workspace with multitrack editing, built-in studio effects, VST3 hosting, and optional local Applio voice conversion.
+</p>
+
+<p align="center">
+  <a href="../../releases/download/v2.0.0-beta.1/Flow-Studio-Beta-Setup-2.0.0-beta.1.exe"><strong>Download Flow Studio Beta for Windows</strong></a>
+  ·
+  <a href="../../issues">Report a Beta issue</a>
+</p>
+
+> Flow Studio is currently free to download and use. It is proprietary software: this public repository contains release documentation, not the application source code.
+
+## What is included
+
+- Native x64 Windows application and installer
+- Multitrack recording, editing, mixing, project save/load, undo/redo, and mix export
+- 35 built-in studio effects with dedicated interfaces and factory modes
+- FlowTune pitch correction, visual point EQ, adaptive gate, compressor, duck reverb, formant shifting, and more
+- VST3 discovery, hosting, editor windows, state recall, and crash-isolated scanning
+- WAV, FLAC, MP3, OGG/OGA, AIFF, and M4A import
+- WAV, FLAC, and OGG complete-mix export plus FLAC track/clip export
+- BPM and musical-key analysis
+- Optional, non-destructive ReVoice conversion through a separately installed Applio runtime
+
+## Requirements
+
+- Windows 10 or Windows 11, 64-bit
+- Headphones and an audio input device for recording/monitoring
+- VST3 plug-ins are optional and installed separately
+- [Applio](https://github.com/IAHispano/Applio) is optional and only needed for ReVoice
+
+## Install
+
+1. Download `Flow-Studio-Beta-Setup-2.0.0-beta.1.exe` from the link above or the [v2.0.0-beta.1 release page](../../releases/tag/v2.0.0-beta.1).
+2. Compare the file's SHA-256 value with [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt).
+3. Run the installer and open **Flow Studio** from the Start menu or desktop shortcut.
+4. Open **Settings**, select the output device and microphone, and choose a suitable sample rate and buffer size before recording.
+
+The first public Beta installer is not code-signed. Windows may show an unknown-publisher warning. Confirm that the installer came from this repository and that its checksum matches before choosing to run it. Do not download Flow Studio from mirrors or re-upload sites.
+
+For detailed setup and workflows, read the [Installation Guide](INSTALL.md) and [User Guide](USER_GUIDE.md).
+
+## Optional Applio / ReVoice setup
+
+Flow Studio does not bundle or install Applio, Python, voice models, or indexes.
+
+1. Download Applio only from the [official Applio repository and Releases page](https://github.com/IAHispano/Applio/releases).
+2. Complete Applio's own installation and verify it works independently.
+3. In Flow Studio, right-click a vocal clip and choose **ReVoice**.
+4. Select the Applio installation folder if it is not detected. Flow Studio currently expects that folder to contain `core.py` and `env\python.exe`.
+5. Select a `.pth` model, optionally select a `.index` file, adjust the conversion settings, and process the clip.
+
+Only use voice models and source recordings you have permission to use. Applio is a separate third-party project and is not affiliated with or distributed by Flow Studio.
+
+## Beta feedback
+
+Please use the repository's [issue tracker](../../issues) for reproducible bugs and feature requests. Before opening a bug, read [Beta Testing](BETA_TESTING.md). Never attach private recordings, paid plug-ins, voice models, license keys, or personal information to a public issue.
+
+## Privacy
+
+Flow Studio has no account system, analytics, advertising, or Flow Studio cloud service. Projects and recordings remain local unless you move or share them. Optional third-party VST3 plug-ins and Applio have their own behavior and policies. See [Privacy](PRIVACY.md).
+
+## Release status
+
+This is Beta software. Back up projects and irreplaceable recordings before updates, and keep original audio when testing ReVoice. See [Release Notes](RELEASE_NOTES.md) for current limitations.
