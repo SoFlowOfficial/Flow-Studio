@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/download/v2.0.0-beta.1/Flow-Studio-Beta-Setup-2.0.0-beta.1.exe"><strong>Download Flow Studio Beta for Windows</strong></a>
+  <a href="../../releases/download/v2.0.0-beta.2/Flow-Studio-Beta-Setup-2.0.0-beta.2.exe"><strong>Download Flow Studio Beta for Windows</strong></a>
   ·
   <a href="../../issues">Report a Beta issue</a>
 </p>
@@ -37,12 +37,12 @@
 
 ## Install
 
-1. Download `Flow-Studio-Beta-Setup-2.0.0-beta.1.exe` from the link above or the [v2.0.0-beta.1 release page](../../releases/tag/v2.0.0-beta.1).
+1. Download `Flow-Studio-Beta-Setup-2.0.0-beta.2.exe` from the link above or the [v2.0.0-beta.2 release page](../../releases/tag/v2.0.0-beta.2).
 2. Compare the file's SHA-256 value with [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt).
 3. Run the installer and open **Flow Studio** from the Start menu or desktop shortcut.
 4. Open **Settings**, select the output device and microphone, and choose a suitable sample rate and buffer size before recording.
 
-The first public Beta installer is not code-signed. Windows may show an unknown-publisher warning. Confirm that the installer came from this repository and that its checksum matches before choosing to run it. Do not download Flow Studio from mirrors or re-upload sites.
+The Beta installer is not code-signed. Windows may show an unknown-publisher warning. Confirm that the installer came from this repository and that its checksum matches before choosing to run it. Do not download Flow Studio from mirrors or re-upload sites.
 
 For detailed setup and workflows, read the [Installation Guide](INSTALL.md) and [User Guide](USER_GUIDE.md).
 
@@ -68,4 +68,4 @@ Flow Studio has no account system, analytics, advertising, or Flow Studio cloud 
 
 ## Release status
 
-This is Beta software. Back up projects and irreplaceable recordings before updates, and keep original audio when testing ReVoice. See [Release Notes](RELEASE_NOTES.md) for current limitations.
+This is Beta software. Back up projects and irreplaceable recordings before updates, and keep original audio when testing ReVoice. See the [Changelog](CHANGELOG.md) and [Release Notes](RELEASE_NOTES.md) for update details and current limitations.

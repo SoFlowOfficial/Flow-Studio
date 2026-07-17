@@ -6,12 +6,12 @@ Flow Studio Beta supports 64-bit Windows 10 and Windows 11. Close any previous F
 
 ## Download and verify
 
-1. Open the [official v2.0.0-beta.1 release](../../releases/tag/v2.0.0-beta.1).
-2. Download `Flow-Studio-Beta-Setup-2.0.0-beta.1.exe`.
+1. Open the [official v2.0.0-beta.2 release](../../releases/tag/v2.0.0-beta.2).
+2. Download `Flow-Studio-Beta-Setup-2.0.0-beta.2.exe`.
 3. Open PowerShell in the folder containing the download and run:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 '.\Flow-Studio-Beta-Setup-2.0.0-beta.1.exe'
+   Get-FileHash -Algorithm SHA256 '.\Flow-Studio-Beta-Setup-2.0.0-beta.2.exe'
    ```
 
 4. Confirm the result matches [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt).
