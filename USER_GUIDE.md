@@ -3,7 +3,7 @@
 ## Start a project
 
 1. Open Flow Studio and configure the microphone and output in **Settings**.
-2. Import a beat with **Import**, drag an audio file into a track, or double-click an empty timeline lane.
+2. Import a beat with **Import → From device**, use **Import → From YouTube link** for a public beat you have permission to use, drag an audio file into a track, or double-click an empty timeline lane.
 3. Press **Find BPM + Key** on the imported beat's track to analyze it and set the project tempo/key, or set both values manually in the toolbar.
 4. Add tracks with **+ Add Track**. New tracks are named `Track #` and can be renamed or recolored from their right-click menu.
 
@@ -31,19 +31,19 @@ Duplicating a track copies its audio, mixer settings, effects, VST3 state, and R
 
 ## Add effects
 
-1. Select a track and open the **Plugins** area.
-2. Search by effect, category, plug-in, or manufacturer.
-3. Add a built-in processor or VST3 plug-in.
-4. Choose **Open Editor** for its dedicated interface.
-5. Start with a factory mode, then adjust the controls for the recording.
+1. Select a track and choose **Open Effect Rack** in the Recording Manager.
+2. Use **+ Add Effect** and search by effect name or category.
+3. Add a built-in processor, or choose **Add VST3** for an installed plug-in.
+4. Open an effect's dedicated editor.
+5. Start with a factory mode or **Auto Set From Track**, then adjust the editable controls for the recording.
 
-Major built-in processors include FlowTune, Visual Point EQ, Adaptive Noise Gate, compressors, de-essers, pitch/formant tools, End-of-Line Duck Reverb, delays, modulation, saturation, and utilities.
+Major built-in processors include FlowTune, Flow EQ 8, Dynamic Formant, Adaptive Noise Gate, compressors, de-essers, pitch/formant tools, End-of-Line Duck Reverb, delays, modulation, saturation, and utilities.
 
 Built-in effects and supported VST3s report their processing delay to Flow Studio. The mixer compensates other tracks to preserve timing.
 
 ## Use ReVoice
 
-ReVoice sends only the chosen vocal audio to the separately installed local Applio runtime.
+ReVoice sends only the chosen vocal audio to the separately installed local Applio runtime. Beta 3 is tested with Applio 3.2.9 and 3.6.3.
 
 1. Right-click a vocal clip and choose **ReVoice**.
 2. Select the `.pth` model and optional `.index` file with the searchable selectors.

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/download/v2.0.0-beta.2/Flow-Studio-Beta-Setup-2.0.0-beta.2.exe"><strong>Download Flow Studio Beta for Windows</strong></a>
+  <a href="../../releases/download/v2.0.0-beta.3/Flow-Studio-Beta-Setup-2.0.0-beta.3.exe"><strong>Download Flow Studio Beta for Windows</strong></a>
   ·
   <a href="../../issues">Report a Beta issue</a>
 </p>
@@ -20,12 +20,13 @@
 
 - Native x64 Windows application and installer
 - Multitrack recording, editing, mixing, project save/load, undo/redo, and mix export
-- 35 built-in studio effects with dedicated interfaces and factory modes
-- FlowTune pitch correction, visual point EQ, adaptive gate, compressor, duck reverb, formant shifting, and more
+- 41 built-in studio effects with dedicated interfaces, factory modes, and track-aware automatic setup
+- FlowTune pitch correction, live-spectrum Flow EQ 8, Dynamic Formant, adaptive gate, compressor, duck reverb, and more
 - VST3 discovery, hosting, editor windows, state recall, and crash-isolated scanning
 - WAV, FLAC, MP3, OGG/OGA, AIFF, and M4A import
 - WAV, FLAC, and OGG complete-mix export plus FLAC track/clip export
 - BPM and musical-key analysis
+- Device import and permission-gated YouTube beat import into a new track
 - Optional, non-destructive ReVoice conversion through a separately installed Applio runtime
 
 ## Requirements
@@ -37,7 +38,7 @@
 
 ## Install
 
-1. Download `Flow-Studio-Beta-Setup-2.0.0-beta.2.exe` from the link above or the [v2.0.0-beta.2 release page](../../releases/tag/v2.0.0-beta.2).
+1. Download `Flow-Studio-Beta-Setup-2.0.0-beta.3.exe` from the link above or the [v2.0.0-beta.3 release page](../../releases/tag/v2.0.0-beta.3).
 2. Compare the file's SHA-256 value with [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt).
 3. Run the installer and open **Flow Studio** from the Start menu or desktop shortcut.
 4. Open **Settings**, select the output device and microphone, and choose a suitable sample rate and buffer size before recording.
@@ -53,7 +54,7 @@ Flow Studio does not bundle or install Applio, Python, voice models, or indexes.
 1. Download Applio only from the [official Applio repository and Releases page](https://github.com/IAHispano/Applio/releases).
 2. Complete Applio's own installation and verify it works independently.
 3. In Flow Studio, right-click a vocal clip and choose **ReVoice**.
-4. Select the Applio installation folder if it is not detected. Flow Studio currently expects that folder to contain `core.py` and `env\python.exe`.
+4. Select the Applio installation folder if it is not detected. Flow Studio expects that folder to contain `core.py` and `env\python.exe`; Beta 3 is tested with Applio 3.2.9 and 3.6.3.
 5. Select a `.pth` model, optionally select a `.index` file, adjust the conversion settings, and process the clip.
 
 Only use voice models and source recordings you have permission to use. Applio is a separate third-party project and is not affiliated with or distributed by Flow Studio.

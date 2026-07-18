@@ -6,12 +6,12 @@ Flow Studio Beta supports 64-bit Windows 10 and Windows 11. Close any previous F
 
 ## Download and verify
 
-1. Open the [official v2.0.0-beta.2 release](../../releases/tag/v2.0.0-beta.2).
-2. Download `Flow-Studio-Beta-Setup-2.0.0-beta.2.exe`.
+1. Open the [official v2.0.0-beta.3 release](../../releases/tag/v2.0.0-beta.3).
+2. Download `Flow-Studio-Beta-Setup-2.0.0-beta.3.exe`.
 3. Open PowerShell in the folder containing the download and run:
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 '.\Flow-Studio-Beta-Setup-2.0.0-beta.2.exe'
+   Get-FileHash -Algorithm SHA256 '.\Flow-Studio-Beta-Setup-2.0.0-beta.3.exe'
    ```
 
 4. Confirm the result matches [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt).
@@ -49,7 +49,7 @@ In Flow Studio, open the Effect Rack, choose **Add VST3**, and use **Refresh** a
 
 1. Install and test [Applio](https://github.com/IAHispano/Applio) separately using its official instructions.
 2. Right-click a vocal clip in Flow Studio and choose **ReVoice**.
-3. Select the Applio root folder. The current bridge expects `core.py` and `env\python.exe` inside that folder.
+3. Select the Applio root folder. The bridge expects `core.py` and `env\python.exe` inside that folder. Beta 3 is tested with Applio 3.2.9 and 3.6.3 and automatically adapts to their different inference APIs.
 4. Choose a `.pth` voice model and optional `.index` file from the searchable selectors.
 
 Applio and voice models are not part of the Flow Studio installer. Use models and recordings only with appropriate permission.
