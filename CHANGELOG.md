@@ -2,6 +2,26 @@
 
 Flow Studio public Betas use `MAJOR.MINOR.PATCH-beta.N`. The Beta number increases for every public Beta installer so releases and bug reports can always be matched to an exact build.
 
+## 2.0.0-beta.4 - 2026-07-21
+
+### Added
+
+- Added FlowTune Harmony 4, Flow Prism EQ 6, and Dynamic Reverb as separate advanced Pro Effects while keeping their simpler built-in alternatives.
+- Added a tabbed effect browser with a dedicated Pro Effects filter and a detachable Recording/Mixer dock.
+- Added cross-track clip dragging, equal-power clip fade handles, multi-track marquee selection/group movement, and Ctrl+C/Ctrl+V clip copy and paste.
+- Added independent before-AI Conversion Pitch and after-AI Output Pitch controls to ReVoice.
+
+### Changed
+
+- Upgraded Find BPM + Key with multi-band onset analysis, tempo consensus, tuning correction, and section-level key voting.
+- Rebuilt Dynamic Formant as a pitch-independent vocal-tract processor with clearer throat, word-shaping, and consonant controls.
+
+### Fixed
+
+- Repaired Undo/Redo history, including sample-content replacements, post-Undo branching, and pending edits.
+- Fixed partial or invalid multi-clip vertical moves, fade behavior after trimming/splitting, and timeline menu positioning.
+- Reduced Dynamic Formant doubling/phase artifacts and prevented Dynamic Reverb from allocating its large processing state for unrelated effects.
+
 ## 2.0.0-beta.3 - 2026-07-18
 
 ### Added

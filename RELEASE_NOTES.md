@@ -1,19 +1,18 @@
-# Flow Studio 2.0.0 Beta 3
+# Flow Studio 2.0.0 Beta 4
 
-Tag: `v2.0.0-beta.3`
+Tag: `v2.0.0-beta.4`
 
 ## What changed
 
-- Rebuilt Visual Point EQ as **Flow EQ 8**, with eight typed bands, interactive points, coloured response curves, and a live post-effect spectrum with peak hold.
-- Added **Dynamic Formant**, including vowel-aware liquid motion, character controls, live formant feedback, and the `Wicked Wet A` factory sound.
-- Added track-aware **AUTO SET FROM TRACK** analysis to every built-in effect so users can generate editable starting settings from the selected track.
-- Added Vocal Rider, Multiband Control, Soft Clipper, Harshness Controller, and Bass Enhancer, bringing the built-in rack to 41 effects.
-- Added permission-gated YouTube beat import into a new track with source and producer metadata.
-- Refined FlowTune's monophonic correction path for clearer consonants, more reliable scale targets, faster real note changes, and less dulling or wobble.
-- Reorganized ReVoice into a cleaner six-stage workflow and added automatic compatibility with both Applio 3.2.9 and 3.6.3.
-- Fixed ReVoice opening freezes by moving model discovery off the interface thread and avoiding recursive scans of Applio's embedded Python environment.
-- Fixed Dynamic Formant behaving mostly like a level boost instead of an audible vowel transformation.
-- Fixed YouTube radio links containing `start_radio=1` being rejected.
+- Added **FlowTune Harmony 4**, a separate advanced pitch processor with modern/classic models, detailed retune controls, custom scales, formant and vibrato shaping, a four-voice Harmony Player, and a dedicated three-page editor.
+- Added **Flow Prism EQ 6**, a separate six-band Pro EQ with eight filter types, selectable slopes, minimum/linear phase, live pre/post spectra, A/B comparison, band solo, and an original dedicated interface.
+- Added **Dynamic Reverb**, with five space models, early/late shaping, tone-dependent decay, motion, ducking, de-hiss, level matching, and optional S/T-focused tail excitation.
+- Added effect-category tabs, a **Pro Effects** filter, and a Recording/Mixer dock that can detach into its own resizable window or snap back to the bottom.
+- Added equal-power clip fade handles, vertical dragging between tracks, multi-track marquee selection, group movement, and Ctrl+C/Ctrl+V clip copy and paste.
+- Upgraded **Find BPM + Key** with multi-band onset analysis, tempo consensus, tuning-aware harmonic profiles, and section-level key voting.
+- Rebuilt Dynamic Formant as a pitch-independent vocal-tract processor and removed the phasey parallel core that could sound like a second vocal.
+- Added two independent ReVoice pitch stages: **Conversion Pitch / Before AI** affects voice generation, while optional **Output Pitch / After AI** shifts the completed AI vocal on Applio 3.6 or newer.
+- Repaired Undo/Redo state handling, invalid multi-clip moves, clip fades after trimming or splitting, and timeline menu positioning.
 
 ## Beta limitations
 
@@ -25,6 +24,6 @@ Tag: `v2.0.0-beta.3`
 
 ## Installer
 
-`Flow-Studio-Beta-Setup-2.0.0-beta.3.exe`
+`Flow-Studio-Beta-Setup-2.0.0-beta.4.exe`
 
 Verify its SHA-256 digest against [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt).
