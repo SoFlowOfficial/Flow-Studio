@@ -1,6 +1,6 @@
 # Flow Studio Privacy
 
-Flow Studio is a local desktop application. The Beta has no Flow Studio account system, analytics, advertising, telemetry, or Flow Studio cloud service. It does not intentionally upload projects, recordings, settings, or effect presets.
+Flow Studio is a local desktop application. It has no Flow Studio account system, analytics, advertising, telemetry, or Flow Studio cloud service. It does not intentionally upload projects, recordings, settings, or effect presets.
 
 Projects and recordings remain on the computer unless the user moves, uploads, or shares them. The portable project-media folder is created beside a saved project.
 

@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Read the Beta testing guide
-    url: https://github.com/SoFlowOfficial/Flow-Studio/blob/main/BETA_TESTING.md
+  - name: Read the support guide
+    url: https://github.com/SoFlowOfficial/Flow-Studio/blob/main/SUPPORT.md
     about: Review the reporting checklist before opening an issue.

@@ -1,20 +1,20 @@
-name: Beta bug report
-description: Report a reproducible problem in the current Flow Studio Beta
+name: Bug report
+description: Report a reproducible problem in the current Flow Studio release
 title: "[Bug] "
-labels: [bug, beta]
+labels: [bug]
 body:
   - type: checkboxes
     attributes:
       label: Before submitting
       options:
-        - label: I tested the newest published Beta and searched existing issues.
+        - label: I tested the newest published release and searched existing issues.
           required: true
         - label: I removed private recordings, paid plug-ins/models, license keys, and personal information.
           required: true
   - type: input
     attributes:
       label: Flow Studio version
-      placeholder: 2.0.0-beta.1
+      placeholder: 2.0.0
     validations:
       required: true
   - type: input

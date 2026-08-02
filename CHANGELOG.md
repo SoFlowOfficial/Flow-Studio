@@ -1,6 +1,28 @@
 # Flow Studio Changelog
 
-Flow Studio public Betas use `MAJOR.MINOR.PATCH-beta.N`. The Beta number increases for every public Beta installer so releases and bug reports can always be matched to an exact build.
+Stable Flow Studio releases use `MAJOR.MINOR.PATCH`. Historical public Betas remain listed below so older installers and bug reports can be matched to an exact build.
+
+## 2.0.0 - 2026-08-01
+
+### Added
+
+- Added native Windows ASIO hosting with direct full-duplex interface I/O, driver control panels, persistent physical-input selection, and up to 64 driver-reported named input channels.
+- Expanded the built-in library to 53 processors with categorized browsing, dedicated interfaces, factory modes, project recall, and track-aware Auto Set.
+- Added Flow-Zen-AutoPitch, Flow-Zen-Limiter 2, Flow-Zen-VocalTweak, Flow-Zen-NoiseFocus, Flow-Zen-OptoPress, Flow-Zen-FETDrive, and Flow-Zen-BusGlue.
+- Added Flow Graphic EQ 7 and Flow Tone EQ3-M while retaining Flow EQ 8 and Flow Prism EQ 6.
+- Added a silent three-second countdown before the headphone-to-microphone multi-beep latency test.
+
+### Changed
+
+- Rebuilt the application shell, Mixer, Recording Manager, Effect Rack, standard effect windows, and Appearance settings for a cleaner professional workflow.
+- Upgraded the mixer with selected-insert focus, live meters, pan, arm/mute/solo controls, and precise faders; rebuilt effect cards into a horizontal metered insert chain.
+- ASIO interfaces now use one direct hardware clock for recording and playback, while separate USB microphones and outputs retain the adaptive independent-stream bridge.
+
+### Fixed
+
+- Strengthened broadband-hiss suppression and limiter peak-hold/ceiling enforcement.
+- Preserved delay compensation and real-time stability across the expanded effect library.
+- Fixed limited interface input discovery and added reliable selection/monitoring of channels above input 2.
 
 ## 2.0.0-beta.4 - 2026-07-21
 

@@ -1,4 +1,4 @@
-# Flow Studio Beta User Guide
+# Flow Studio 2 User Guide
 
 ## Start a project
 
@@ -36,7 +36,7 @@ Duplicating a track copies its audio, mixer settings, effects, VST3 state, and R
 
 1. Select a track and choose **Open Effect Rack** in the Recording Manager.
 2. Use **+ Add Effect**, browse by category, or search by effect name or category.
-3. Enable **Pro Effects** to focus on FlowTune Harmony 4, Flow Prism EQ 6, Dynamic Reverb, and Dynamic Formant.
+3. Enable **Pro Effects** to focus on FlowTune Harmony 4, Flow Prism EQ 6, Dynamic Reverb, Dynamic Formant, Flow Graphic EQ 7, Flow Tone EQ3-M, and the complete Zen processor family.
 4. Add a built-in processor, or choose **Add VST3** for an installed plug-in.
 5. Open the effect's dedicated editor. Start with a factory mode or **Auto Set From Track**, then adjust the editable controls.
 
@@ -46,7 +46,7 @@ Built-in effects and supported VST3s report their processing delay to Flow Studi
 
 ## Use ReVoice
 
-ReVoice sends only the chosen vocal audio to the separately installed local Applio runtime. Beta 4 is tested with Applio 3.2.9 and 3.6.3.
+ReVoice sends only the chosen vocal audio to the separately installed local Applio runtime. Flow Studio 2.0.0 is tested with Applio 3.2.9 and 3.6.3.
 
 1. Right-click a vocal clip and choose **ReVoice**.
 2. Select the `.pth` model and optional `.index` file with the searchable selectors.
